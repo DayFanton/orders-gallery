@@ -192,7 +192,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "02.11.2013"
+    "date": "30.10.2013"
   },
   {
     "filename": "crafter",
@@ -224,7 +224,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "18.11.2011"
+    "date": "10.10.2011"
   },
   {
     "filename": "realms_mapmaker",
@@ -256,7 +256,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "14.05.2013"
+    "date": "16.05.2012"
   },
   {
     "filename": "mojira_moderator",
@@ -264,7 +264,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "14.03.2013"
+    "date": "25.12.2014"
   },
   {
     "filename": "mojang_classic",
@@ -288,7 +288,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "10.12.2014"
+    "date": "07.10.2014"
   },
   {
     "filename": "turtle",
@@ -304,7 +304,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "04.09.2015"
+    "date": "04.05.2015"
   },
   {
     "filename": "test",
@@ -352,7 +352,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "26.06.2015"
+    "date": "11.10.2013"
   },
   {
     "filename": "spade",
@@ -368,7 +368,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "11.01.2024"
+    "date": "19.08.2011"
   },
   {
     "filename": "millionth_customer",
@@ -384,7 +384,7 @@
     "customer": "Игроки",
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
-    "date": "12.11.2012"
+    "date": "21.04.2011"
   },
   {
     "filename": "prismarine",
@@ -490,5 +490,45 @@
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
     "date": "01.04.2023"
+  },
+  {
+    "filename": "nyan",
+    "capeName": "Нян",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "01.04.2023"
+  },
+  {
+    "filename": "no_circle",
+    "capeName": "Без круга",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "01.04.2023"
+  },
+  {
+    "filename": "blonk",
+    "capeName": "Пустай",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "01.04.2023"
+  },
+  {
+    "filename": "awesom",
+    "capeName": "Потрясн",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "01.04.2023"
+  },
+  {
+    "filename": "unused_1",
+    "capeName": "Неиспользуемый 1",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "10.10.2011"
   }
 ]
