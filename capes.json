@@ -466,5 +466,29 @@
     "author": "Mojang",
     "authorUrl": "https://www.minecraft.net",
     "date": "09.05.2013"
+  },
+  {
+    "filename": "xbox_birthday1",
+    "capeName": "Первый день рождения Xbox",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "09.05.2013"
+  },
+  {
+    "filename": "Veterinatian",
+    "capeName": "Ветеринар",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "01.04.2023"
+  },
+  {
+    "filename": "squid",
+    "capeName": "Кальмар",
+    "customer": "Игроки",
+    "author": "Mojang",
+    "authorUrl": "https://www.minecraft.net",
+    "date": "01.04.2023"
   }
 ]
